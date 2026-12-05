@@ -25,25 +25,10 @@ The inserted elements update with changes to the original design
 Select the objects to modify then specify the distance or angle. Use set pivot to reposition the manipulator
 
 ## PROCEDURE:
-### STEP 1: 
- Identifying the given model.
-
-### STEP 2: Importing the components.
-Firstly, we import all the necessary parts into the assembly project. Here, we use Finger, gear linkage, Secondary Linkage, Base. For, Importing the components into the project, we use the insert derive option in the Insert>Insert Derive.
-
-### STEP 3: 
-We place the base model onto the X-Y plane.
-
-### STEP 4: Aligning the components
-Then we align the imported, Gear linkage model, in its respective slot of the base.
-For aligning the component onto the base, we use the align option, available in Modify>Align.
-For aligning the component onto the base, we first select the “from” coordinates then we select the “To” coordinates in the given base model. At first, the model might not align properly, so, we use the flip option to bring the component to the desired position.
-
-### STEP 5: 
-We follow the same steps for aligning the components onto their respective      slots on the base component.
-
-### Note: 
-If the components do not fit properly into the slots, it can be moved into the slot using the Move option.
+Step 1: Creating base
+★ Change the part design into  hybrid 
+★ Click create select the top view 
+★ Draw a base horizontal line of length 22mm then draw the  outer line with respective measures ★ Draw two circle of diameter 3mm at the top corner ,middle and bottom   ★ Draw a another circle of diameter 17mm in the bottom  Step 2: Extrude the base ★ Click finish sketch  ★ Extrude the base for 3mm and select the new component operation in extrude dialog box ★ Hide the component Step 3: Creating gear ★ Click automation in the above tab >select add-ins >click scripts and add ins ★ A dialog box will open  ★ Click the super gear ★ A another salon box will open give the module 1.125 ★ Give root fillet radius  as 0.10 ★ Gear thickness as 3mm and hole diameter as 3mm ★ Click ok Step 4: Finishing the gear part ★ Select the gear and click the sketch  ★ Select the two point slot ★ Draw it from the centre of the gear to a distance of  31mm ★ Give the diameter as 8mm ★ Draw a circle of diameter 3mm at the right point of the slot ★ Click finish sketch  ★ Select the slot and extrude it for 3mm  ★ Create a copy of it by right click the component name and copy it then paste it and drag it  ★ Hide the components Step 5: Creating the joint  ★ Select sketch ,click the top view  ★ Draw a line of length 31mm ★ Draw a two circles of diameter 3mm and 7mm at the both end of the line ★ Draw a line joining the two circles  ★ Distance between the two line is 1.5mm ★ Mirror it to the opposite side   Step 6: Extrude the joint
 
 ## INPUT: 
 
