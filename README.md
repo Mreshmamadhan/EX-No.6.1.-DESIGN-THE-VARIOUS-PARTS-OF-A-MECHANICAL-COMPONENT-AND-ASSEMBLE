@@ -25,10 +25,65 @@ The inserted elements update with changes to the original design
 Select the objects to modify then specify the distance or angle. Use set pivot to reposition the manipulator
 
 ## PROCEDURE:
-Step 1: Creating base
-★ Change the part design into  hybrid 
-★ Click create select the top view 
-★ Draw a base horizontal line of length 22mm then draw the  outer line with respective measures ★ Draw two circle of diameter 3mm at the top corner ,middle and bottom   ★ Draw a another circle of diameter 17mm in the bottom  Step 2: Extrude the base ★ Click finish sketch  ★ Extrude the base for 3mm and select the new component operation in extrude dialog box ★ Hide the component Step 3: Creating gear ★ Click automation in the above tab >select add-ins >click scripts and add ins ★ A dialog box will open  ★ Click the super gear ★ A another salon box will open give the module 1.125 ★ Give root fillet radius  as 0.10 ★ Gear thickness as 3mm and hole diameter as 3mm ★ Click ok Step 4: Finishing the gear part ★ Select the gear and click the sketch  ★ Select the two point slot ★ Draw it from the centre of the gear to a distance of  31mm ★ Give the diameter as 8mm ★ Draw a circle of diameter 3mm at the right point of the slot ★ Click finish sketch  ★ Select the slot and extrude it for 3mm  ★ Create a copy of it by right click the component name and copy it then paste it and drag it  ★ Hide the components Step 5: Creating the joint  ★ Select sketch ,click the top view  ★ Draw a line of length 31mm ★ Draw a two circles of diameter 3mm and 7mm at the both end of the line ★ Draw a line joining the two circles  ★ Distance between the two line is 1.5mm ★ Mirror it to the opposite side   Step 6: Extrude the joint
+<br>Step 1: Creating base
+<br>★ Change the part design into  hybrid 
+<br>★ Click create select the top view 
+<br> Draw a base horizontal line of length 22mm then draw the  outer line with respective measures
+<br>★ Draw two circle of diameter 3mm at the top corner ,middle and bottom   
+<br>★ Draw a another circle of diameter 17mm in the bottom  
+<br>Step 2: Extrude the base
+<br>★ Click finish sketch
+<br>★ Extrude the base for 3mm and select the new component operation in extrude dialog box
+<br>★ Hide the component 
+<br>Step 3: Creating gear 
+<br>★ Click automation in the above tab >select add-ins >click scripts and add ins
+<br>★ A dialog box will open 
+<br>★ Click the super gear 
+<br>★ A another salon box will open give the module 1.125
+<br>★ Give root fillet radius  as 0.10
+<br>★ Gear thickness as 3mm and hole diameter as 3mm 
+<br>★ Click ok Step 
+<br>4: Finishing the gear part 
+<br>★ Select the gear and click the sketch 
+<br>★ Select the two point slot 
+<br>★ Draw it from the centre of the gear to a distance of  31mm 
+<br>★ Give the diameter as 8mm
+<br>★ Draw a circle of diameter 3mm at the right point of the slot
+<br>★ Click finish sketch  
+<br> Select the slot and extrude it for 3mm 
+<br>★ Create a copy of it by right click the component name and copy it then paste it and drag it 
+<br>★ Hide the components
+<br>Step 5: Creating the joint  
+<br>★ Select sketch ,click the top view  
+<br>★ Draw a line of length 31mm 
+<br>★ Draw a two circles of diameter 3mm and 7mm at the both end of the line 
+<br>★ Draw a line joining the two circles  
+<br>★ Distance between the two line is 1.5mm 
+<br>★ Mirror it to the opposite side   
+<br>Step 6: Extrude the joint
+<br>Click finish sketch 
+<br>★ Extrude it to 3mm and also select the new component
+<br>★ Create a copy of it
+<br>★ Create a copy of it
+<br>★ Hide the components
+<br>Step 7: Create the clamp
+<br>★ Draw a slot of length 22mm  
+<br>★ And give the diameter as 10mm 
+<br>★ Draw a circle of diameter 3mm at the end points 
+<br>★ Draw a line from the right side at an angle of 157.65 deg
+<br>★ Then complete the outer line as shown 
+<br>Step 8: Extrude the clamp 
+<br>★ Click finish sketch  
+<br>★ Extrude it for 3mm and select new component operation 
+<br>★ Create a copy of it 
+<br>Step 9: Alignment of the components 
+<br>★ Unhide the all the components  
+<br>★ Click alignment ,select the join 
+<br>★ Select the centre point at the lower side of the gear and select the upper middle side circle select rotate motion 
+<br>★ Repeat the same for another gear
+<br>★ Again click join and select the joint component circle hole and select the bottom circle hole
+<br>★ Repeat the same process for another copy of joint
+<br>★ Now using joint place the clamp holes with the gear hole and the joint hole  
 
 ## INPUT: 
 
