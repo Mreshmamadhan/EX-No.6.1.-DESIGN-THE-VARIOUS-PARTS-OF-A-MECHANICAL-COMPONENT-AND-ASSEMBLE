@@ -103,6 +103,14 @@ Select the objects to modify then specify the distance or angle. Use set pivot t
 ![image](https://user-images.githubusercontent.com/113594316/199413636-df0a61ce-964f-490d-9a16-e5986ebbf403.png)
 
 ## OUTPUT:
+<img width="1210" height="661" alt="6 1(1)" src="https://github.com/user-attachments/assets/ea50a27a-f3fc-48f6-9940-175e7c00e582" />
+<img width="712" height="635" alt="6 1(2)" src="https://github.com/user-attachments/assets/9431414b-c2f4-4133-a19a-68a728331989" />
+<img width="1115" height="632" alt="6 1(3)" src="https://github.com/user-attachments/assets/207a789a-dba6-4e96-acc3-c08b6b81c3d8" />
+<img width="1200" height="695" alt="6 1(4)" src="https://github.com/user-attachments/assets/f9bbbe96-6e0c-40d7-a085-564bb5c3f5f9" />
+
+<img width="1030" height="748" alt="image" src="https://github.com/user-attachments/assets/fd113809-7d0f-4be3-903d-645323396fc7" />
+<img width="952" height="723" alt="Screenshot 2026-12-04 151920" src="https://github.com/user-attachments/assets/098912ec-aff5-4bab-bbfd-0f6952030b32" />
+
 
 ## RESULT:
 Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done
